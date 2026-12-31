@@ -1,5 +1,4 @@
-# Novalise-Long
-My personal GitHub profile
+
 # Hi, I'm Novalise Long
 
 Computer Science Graduate | University of Adelaide
